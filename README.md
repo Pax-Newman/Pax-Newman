@@ -5,7 +5,7 @@
 - 🏫 I graduated with a bachelors in Computer Science with a minor in UX Design at Western Washington University
 
 - 🔭 I'm working on:
-    - Working through [Crafting Interpreters]([https://interpreterbook.com/](https://craftinginterpreters.com/)) but with Swift
+    - Working through [Crafting Interpreters](https://craftinginterpreters.com/) but with Swift
     - Making [modules for Lua](https://github.com/Pax-Newman/lutils) for the simple joy of programming
     - Building a project with [Redbean](https://redbean.dev/) and [Fullmoon](https://github.com/pkulchenko/fullmoon)
 
