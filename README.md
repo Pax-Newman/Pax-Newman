@@ -1,13 +1,15 @@
 <h2 align=center> Hi there 👋, I'm Pax </h2>
 
-- 🏫 I just graduated with a bachelors in Computer Science with a minor in UX Design at Western Washington University
+- 💼 I work as a Staff Data Scientist & AI Engineer building interactive systems and automating away the boring stuff so people can spend more time using creative problem solving
+
+- 🏫 I graduated with a bachelors in Computer Science with a minor in UX Design at Western Washington University
 
 - 🔭 I'm working on:
-    - Working through [Writing An Interpreter In Go](https://interpreterbook.com/)
+    - Working through [Crafting Interpreters]([https://interpreterbook.com/](https://craftinginterpreters.com/)) but with Swift
     - Making [modules for Lua](https://github.com/Pax-Newman/lutils) for the simple joy of programming
     - Building a project with [Redbean](https://redbean.dev/) and [Fullmoon](https://github.com/pkulchenko/fullmoon)
 
-- 🌱 Right now I'm pretty obsessed with learning about compiliers and JITs
+- 🌱 Right now I'm pretty obsessed with learning about JIT compilers and automatic memory management techniques
 
 - 💛 Passionate about getting more people into programming and making AI more accessible & ethical
 
